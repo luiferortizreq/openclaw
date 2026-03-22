@@ -1,0 +1,30 @@
+{
+  "name": "openclaw",
+  "version": "1.0.0",
+  "description": "Claude AI capabilities through WhatsApp",
+  "main": "src/index.js",
+  "bin": {
+    "openclaw": "bin/openclaw.js"
+  },
+  "scripts": {
+    "start": "node bin/openclaw.js start",
+    "dev": "node --watch bin/openclaw.js start"
+  },
+  "keywords": [
+    "whatsapp",
+    "claude",
+    "ai",
+    "chatbot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "whatsapp-web.js": "^1.25.0",
+    "@anthropic-ai/sdk": "^0.28.0",
+    "qrcode-terminal": "^0.12.0",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
